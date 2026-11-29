@@ -19,6 +19,11 @@
      "name": "Red",
      "stock": 0,
      "flavors": []
+    },
+    {
+     "name": "new",
+     "stock": 0,
+     "flavors": []
     }
    ],
    "tiers": [
@@ -268,5 +273,5 @@
  "settings": {
   "telegram": "KIOSKI_support"
  },
- "updated": "2026-11-25T23:04:26.834Z"
+ "updated": "2026-11-29T20:30:22.970Z"
 }
