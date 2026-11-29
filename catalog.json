@@ -16,7 +16,7 @@
      "flavors": []
     },
     {
-     "name": "Red",
+     "name": "Marlboro Red",
      "stock": 0,
      "flavors": []
     },
@@ -273,5 +273,5 @@
  "settings": {
   "telegram": "KIOSKI_support"
  },
- "updated": "2026-11-29T20:31:00.808Z"
+ "updated": "2026-11-29T20:31:10.208Z"
 }
