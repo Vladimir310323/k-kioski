@@ -11,7 +11,7 @@
    "image": "img/mw2ntsvmchq1.jpg",
    "variants": [
     {
-     "name": "Gold",
+     "name": "Marlboro Gold",
      "stock": 45,
      "flavors": []
     },
@@ -273,5 +273,5 @@
  "settings": {
   "telegram": "KIOSKI_support"
  },
- "updated": "2026-11-29T20:30:39.138Z"
+ "updated": "2026-11-29T20:31:00.808Z"
 }
