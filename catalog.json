@@ -3,10 +3,10 @@
   {
    "id": "p2",
    "name": {
-    "en": "Marlboro "
+    "en": "Kartonki "
    },
    "desc": {
-    "en": "KARTONKI | BLOCK"
+    "en": ""
    },
    "image": "img/mw2ntsvmchq1.jpg",
    "variants": [
@@ -273,5 +273,5 @@
  "settings": {
   "telegram": "KIOSKI_support"
  },
- "updated": "2026-11-29T20:30:22.970Z"
+ "updated": "2026-11-29T20:30:39.138Z"
 }
