@@ -22,7 +22,7 @@
     },
     {
      "name": "NZ gold ",
-     "stock": 134,
+     "stock": 150,
      "flavors": []
     }
    ],
@@ -273,5 +273,5 @@
  "settings": {
   "telegram": "KIOSKI_support"
  },
- "updated": "2026-11-30T09:03:57.170Z"
+ "updated": "2026-11-30T09:08:15.806Z"
 }
