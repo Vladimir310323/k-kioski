@@ -92,7 +92,7 @@
     },
     {
      "name": "Coco Loco + 2",
-     "stock": 20,
+     "stock": 10,
      "flavors": [
       "Coco Loco",
       "Strawberry Kiwi",
@@ -273,5 +273,5 @@
  "settings": {
   "telegram": "KIOSKI_support"
  },
- "updated": "2026-12-11T19:27:19.665Z"
+ "updated": "2026-12-11T19:27:31.254Z"
 }
