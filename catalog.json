@@ -38,6 +38,10 @@
     {
      "min": 15,
      "price": 50
+    },
+    {
+     "min": 50,
+     "price": 0
     }
    ],
    "stock": 0,
@@ -273,5 +277,5 @@
  "settings": {
   "telegram": "KIOSKI_support"
  },
- "updated": "2026-12-13T12:20:14.390Z"
+ "updated": "2026-12-13T18:36:50.174Z"
 }
