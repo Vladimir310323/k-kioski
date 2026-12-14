@@ -74,7 +74,7 @@
     },
     {
      "name": "Blueberry Raspberry + 2",
-     "stock": 13,
+     "stock": 8,
      "flavors": [
       "Blueberry Raspberry",
       "Triple Melon",
@@ -83,7 +83,7 @@
     },
     {
      "name": "Strawberry Kiwi + 2",
-     "stock": 5,
+     "stock": 10,
      "flavors": [
       "Strawberry Kiwi",
       "Blueberry Ice",
@@ -273,5 +273,5 @@
  "settings": {
   "telegram": "KIOSKI_support"
  },
- "updated": "2026-12-14T16:37:56.014Z"
+ "updated": "2026-12-14T16:46:27.451Z"
 }
