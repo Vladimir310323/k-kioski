@@ -65,7 +65,7 @@
     },
     {
      "name": "Strawberry Dragon Fruit + 2",
-     "stock": 13,
+     "stock": 12,
      "flavors": [
       "Strawberry Dragon Fruit",
       "Red Bull",
@@ -101,7 +101,7 @@
     },
     {
      "name": "Love 66 + 2",
-     "stock": 15,
+     "stock": 16,
      "flavors": [
       "Love 66",
       "Red Bull Watermelon",
@@ -273,5 +273,5 @@
  "settings": {
   "telegram": "KIOSKI_support"
  },
- "updated": "2026-12-14T16:07:45.872Z"
+ "updated": "2026-12-14T16:18:42.303Z"
 }
