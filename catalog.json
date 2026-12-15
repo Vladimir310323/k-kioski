@@ -56,7 +56,7 @@
    "variants": [
     {
      "name": "Watermelon Ice + 2",
-     "stock": 13,
+     "stock": 11,
      "flavors": [
       "Watermelon Ice",
       "Strawberry Vanilla Coke",
@@ -65,7 +65,7 @@
     },
     {
      "name": "Strawberry Dragon Fruit + 2",
-     "stock": 12,
+     "stock": 10,
      "flavors": [
       "Strawberry Dragon Fruit",
       "Red Bull",
@@ -74,7 +74,7 @@
     },
     {
      "name": "Blueberry Raspberry + 2",
-     "stock": 8,
+     "stock": 6,
      "flavors": [
       "Blueberry Raspberry",
       "Triple Melon",
@@ -83,7 +83,7 @@
     },
     {
      "name": "Strawberry Kiwi + 2",
-     "stock": 10,
+     "stock": 8,
      "flavors": [
       "Strawberry Kiwi",
       "Blueberry Ice",
@@ -101,7 +101,7 @@
     },
     {
      "name": "Love 66 + 2",
-     "stock": 15,
+     "stock": 13,
      "flavors": [
       "Love 66",
       "Red Bull Watermelon",
@@ -273,5 +273,5 @@
  "settings": {
   "telegram": "KIOSKI_support"
  },
- "updated": "2026-12-14T16:48:35.487Z"
+ "updated": "2026-12-15T13:54:15.021Z"
 }
