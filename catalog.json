@@ -74,7 +74,7 @@
     },
     {
      "name": "Blueberry Raspberry + 2",
-     "stock": 6,
+     "stock": 5,
      "flavors": [
       "Blueberry Raspberry",
       "Triple Melon",
@@ -273,5 +273,5 @@
  "settings": {
   "telegram": "KIOSKI_support"
  },
- "updated": "2026-12-21T14:22:48.000Z"
+ "updated": "2026-12-22T15:26:16.186Z"
 }
