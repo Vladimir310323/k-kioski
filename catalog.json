@@ -101,7 +101,7 @@
     },
     {
      "name": "Love 66 + 2",
-     "stock": 7,
+     "stock": 6,
      "flavors": [
       "Love 66",
       "Red Bull Watermelon",
@@ -273,5 +273,5 @@
  "settings": {
   "telegram": "KIOSKI_support"
  },
- "updated": "2026-12-23T17:14:07.390Z"
+ "updated": "2026-12-23T18:45:17.074Z"
 }
